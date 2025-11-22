@@ -1,0 +1,6 @@
+- Visiting `/` displays the `HomePage` component with the movie list
+- Visiting `/movie/:id` displays the `MovieDetailPage` component with movie details
+- The movie detail page displays the correct movie information based on the URL id
+- Clicking a movie title on the homepage navigates to `/movie/:id`
+- Clicking "Back to Movies" on the detail page navigates to `/`
+- Navigation does not cause full page reloads (no favicon spinning in browser tab)
